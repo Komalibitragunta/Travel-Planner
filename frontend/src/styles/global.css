@@ -1,0 +1,52 @@
+.itinerary-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+}
+
+.card button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.day-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 15px;
+  padding: 8px 0;
+  border-left: 4px solid #2563eb;
+  padding-left: 10px;
+}
+
+.time {
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.ai-text {
+  margin-top: 15px;
+  font-style: italic;
+}
